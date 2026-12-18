@@ -1,0 +1,1 @@
+Hotfix: correct the project structure description in README.md
